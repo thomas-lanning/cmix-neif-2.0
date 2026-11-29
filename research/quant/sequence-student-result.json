@@ -1,0 +1,91 @@
+{
+  "checked_utc": "2026-11-29T21:59:50.738881+00:00",
+  "epochs": [
+    {
+      "epoch": 1,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 119334.07669095891,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.1132849419017385
+    },
+    {
+      "epoch": 2,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 118325.09190013775,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0906553684650604
+    },
+    {
+      "epoch": 3,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 117807.1434143117,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0790387877167245
+    },
+    {
+      "epoch": 4,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 117197.41746174417,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.065363816254919
+    },
+    {
+      "epoch": 5,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 116826.42825641965,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0570432473598481
+    },
+    {
+      "epoch": 6,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 116367.27174079913,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0467452565638646
+    },
+    {
+      "epoch": 7,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 116024.22443499662,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0390513703234243
+    },
+    {
+      "epoch": 8,
+      "bytes_each": 490214,
+      "targets": 44587,
+      "student_bits": 115658.93971383442,
+      "teacher_bits": 69696.0409863861,
+      "extra_bits_per_target": 1.0308587419527737
+    }
+  ],
+  "independent": {
+    "targets": 340950,
+    "student_bits": 821617.919415691,
+    "teacher_bits": 493273.64366268367,
+    "extra_bits_per_target": 0.9630276455580213,
+    "fit_articles": 768,
+    "selection_articles": 16,
+    "test_articles": 128,
+    "packed_weight_bytes_per_copy": 490214,
+    "native_teacher_copy_bytes": 3744629,
+    "two_copy_saving_against_current": 6454352,
+    "predicted_package_delta_vs_release": 52151409.80896333,
+    "scope": "Independent native transformer-output comparison. Cmix mixer/cache interaction, new runtime code and end-to-end archive are unmeasured."
+  },
+  "other_selection": {
+    "targets": 303296,
+    "student_bits": 724638.9331497444,
+    "teacher_bits": 436247.08996596496,
+    "extra_bits_per_target": 0.9508593690117227
+  },
+  "working_target_bytes": 92455066,
+  "decision": "Reject this trained 490,214-byte predictor on the independent screen."
+}
