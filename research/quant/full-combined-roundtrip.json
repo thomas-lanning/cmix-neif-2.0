@@ -1,0 +1,50 @@
+{
+  "experiment": "Verified full enwik9 encode and decode with quantized predictor and rANS-packed weights",
+  "observed_utc": "2026-12-02T10:07:39.142816+00:00",
+  "source_template_commit": "35d1957a5074db802fc134126afc77b76d931761",
+  "model_packaging_tools_commit": "488c3b2b663accadd1166e4bec70276845c61f80",
+  "packed_model_sha256": "d0995fbfa6774f9e566b668b544b3de3df749b761abcdd8bbaa2595b4e0a2330",
+  "score_bytes": 93345947,
+  "arguments_bytes": 0,
+  "upstream_score_bytes": 93388956,
+  "saved_bytes": 43009,
+  "working_one_percent_target_bytes": 92455066,
+  "bytes_above_working_target": 890881,
+  "verification": "The fresh archive matched the independently assembled archive byte for byte. An isolated decoder recovered enwik9, which passed a byte comparison and SHA-256 check against the official corpus.",
+  "artifacts": {
+    "encode/comp9": {
+      "bytes": 4017407,
+      "sha256": "6146cf415ddaf5a56e7cfd1f0d52631d11babd93c3a838fc53cf5792037c53d3"
+    },
+    "encode/archive9": {
+      "bytes": 89328540,
+      "sha256": "e4e595012958a25a5d979f2baa34c343a43e93ed35bcdd3917c06a07be7631de"
+    },
+    "decode/archive9": {
+      "bytes": 89328540,
+      "sha256": "e4e595012958a25a5d979f2baa34c343a43e93ed35bcdd3917c06a07be7631de"
+    },
+    "decode/enwik9_uncompressed": {
+      "bytes": 1000000000,
+      "sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc"
+    }
+  },
+  "phases": {
+    "encode": {
+      "finished_utc": "2026-12-01T21:56:14.846381+00:00",
+      "gnu_time": [
+        "Elapsed (wall clock) time (h:mm:ss or m:ss): 47:51:07",
+        "Maximum resident set size (kbytes): 10227240",
+        "Exit status: 0"
+      ]
+    },
+    "decode": {
+      "finished_utc": "2026-12-02T02:22:13.855983+00:00",
+      "gnu_time": [
+        "Elapsed (wall clock) time (h:mm:ss or m:ss): 52:17:05",
+        "Maximum resident set size (kbytes): 10225456",
+        "Exit status: 0"
+      ]
+    }
+  }
+}
