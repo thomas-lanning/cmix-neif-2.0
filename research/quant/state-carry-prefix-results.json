@@ -1,0 +1,40 @@
+{
+  "change": "Preserve the frozen BITLSTM hidden and cell states across 1,024-bit windows; reset on a trained slot change.",
+  "comparison": "Unchanged upstream weights and native arithmetic coder. Input is a prefix of the 501,062,281-byte preprocessed stream. Stable payload sizes exclude the termination byte; executable sizes are unmeasured.",
+  "checked_utc": "2026-12-03T21:17:45.356434+00:00",
+  "native_trials": [
+    {
+      "input_bytes": 20000000,
+      "roundtrip": true,
+      "control_stable_bytes": 3367414,
+      "candidate_stable_bytes": 3366578,
+      "payload_delta_bytes": -836,
+      "decoded_sha256": "e3f8084643cb36eac12231108fefc98056d9e415dd7d66fd077d07a6f8796359",
+      "checkpoints": {
+        "15282108": -820,
+        "16000000": -824,
+        "17000000": -828,
+        "18000000": -830,
+        "20000000": -836
+      }
+    },
+    {
+      "input_bytes": 40000000,
+      "roundtrip": true,
+      "control_stable_bytes": 6546535,
+      "candidate_stable_bytes": 6545442,
+      "payload_delta_bytes": -1093,
+      "decoded_sha256": "2e553f20043278bd04a18d236412541c054525dfaca8836a160ffd065539f481",
+      "checkpoints": {
+        "15282108": -820,
+        "16000000": -824,
+        "17000000": -828,
+        "18000000": -830,
+        "20000000": -836,
+        "30000000": -966,
+        "40000000": -1093
+      }
+    }
+  ],
+  "delta_in_second_20000000_bytes": -257
+}
